@@ -29,4 +29,4 @@ WASD to move or fly, Shift to run, Space to take off, glide or leap, C to land o
 
 World, characters, names, story and music are original. Textures come from [Poly Haven](https://polyhaven.com) (CC0). Type: Anybody and Overpass (OFL).
 
-By Juan José Holguín.
+By Juan José Holguín. Made with the help of AI tools.
