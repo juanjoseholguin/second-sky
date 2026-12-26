@@ -1,0 +1,5 @@
+node_modules
+dist
+avances
+.vercel
+.env*
